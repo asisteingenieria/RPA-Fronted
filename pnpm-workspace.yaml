@@ -1,0 +1,4 @@
+# Corrección de seguridad (hacking ético 27/11/2026): seroval GHSA-f86p-h4j2-7qgj y GHSA-9wx9-5pv9-3349.
+overrides:
+  seroval: '>=1.6.11'
+  seroval-plugins: '>=1.6.11'
